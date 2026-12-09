@@ -1,0 +1,8 @@
+.horizontal-contact-me-container {
+    align-content: flex-start;
+}
+.contact-me-list{
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}

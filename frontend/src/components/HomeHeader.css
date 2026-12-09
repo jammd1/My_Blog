@@ -3,6 +3,7 @@
     align-items: center;
     gap: 42px;
     padding-left: 24px;
+    justify-content: center;
 }
 
 .home-header h1 {

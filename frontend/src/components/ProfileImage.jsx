@@ -1,5 +1,5 @@
 import React from "react";
-import profileImage from "../assets/profileImage.png";
+import profileImage from "../assets/profile_image.png";
 import './ProfileImage.css';
 
 function ProfileImage() {
